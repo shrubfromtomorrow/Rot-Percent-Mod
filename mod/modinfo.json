@@ -1,0 +1,11 @@
+﻿{
+    "id": "nyapaw.regionrotprog",
+    "name": "Region Rot Progress",
+    "version": "1.0.5",
+    "authors": "nyapaw, shrubfromtomorrow",
+    "description": "Track how much the rot has grown consumed a region throughout the cycles! Watcher only.",
+    "requirements": ["watcher"],
+    "requirements_names": ["The Watcher"],
+    "tags": ["Game Mechanics"],
+    "checksum_override_version": true
+}
